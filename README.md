@@ -15,4 +15,5 @@ node app.js
 
 ## API Endpoints
 POST /api/addSchool
+
 GET /api/listSchools
